@@ -1,0 +1,567 @@
+{
+  "files": [
+    {
+      "id": 1,
+      "source": "dpd",
+      "filename": "allfiles.zip",
+      "sha256": "e89dc3e303c5372b101059b273cb96230d957a37ca760440b85db6a2e3575737",
+      "version": "courante",
+      "downloaded_at": "2026-11-27T13:24:14.3035162+00:00",
+      "bytes": 1508674,
+      "source_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drug-product-database/allfiles.zip",
+      "raw_status": "raw_absent_from_snapshot",
+      "counts": {
+        "dpd-ingredient": 19465,
+        "dpd-produit": 13379,
+        "dpd-statut": 49464
+      }
+    },
+    {
+      "id": 2,
+      "source": "dpd",
+      "filename": "allfiles_ap.zip",
+      "sha256": "8b95c9313e6bc61828c865c7b4cf2a4dc4aa655f019401e013795893c9cc3a43",
+      "version": "courante",
+      "downloaded_at": "2026-11-27T13:24:16.6449304+00:00",
+      "bytes": 369402,
+      "source_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drug-product-database/allfiles_ap.zip",
+      "raw_status": "raw_absent_from_snapshot",
+      "counts": {
+        "dpd-ingredient": 5528,
+        "dpd-produit": 3700,
+        "dpd-statut": 5983
+      }
+    },
+    {
+      "id": 3,
+      "source": "dpd",
+      "filename": "allfiles_ia.zip",
+      "sha256": "080b267ac7cc0c3e2e5c9d6dd1ef3c6edea406eb6be0b09d4d92fdbfa35ac0bf",
+      "version": "courante",
+      "downloaded_at": "2026-11-27T13:24:19.1016905+00:00",
+      "bytes": 5603318,
+      "source_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drug-product-database/allfiles_ia.zip",
+      "raw_status": "raw_absent_from_snapshot",
+      "counts": {
+        "dpd-ingredient": 91681,
+        "dpd-produit": 38695,
+        "dpd-statut": 109612
+      }
+    },
+    {
+      "id": 4,
+      "source": "dpd",
+      "filename": "allfiles_dr.zip",
+      "sha256": "1cd881bc3e9ccec598d75b619feed3834d63c372e8b8ad71b869e454d9483d95",
+      "version": "courante",
+      "downloaded_at": "2026-11-27T13:24:20.4163735+00:00",
+      "bytes": 315297,
+      "source_url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drug-product-database/allfiles_dr.zip",
+      "raw_status": "raw_absent_from_snapshot",
+      "counts": {
+        "dpd-ingredient": 3968,
+        "dpd-produit": 2442,
+        "dpd-statut": 10721
+      }
+    },
+    {
+      "id": 5,
+      "source": "hpo",
+      "filename": "hp.obo",
+      "sha256": "93dace952fcb3ec4728818857f6ba76bc2d5312f4d83266519b8694b8e798f22",
+      "version": "v2026-09-01",
+      "downloaded_at": "2026-11-27T13:09:54.074841+00:00",
+      "bytes": 10863613,
+      "source_url": "https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2026-09-01/hp.obo",
+      "raw_status": "present_hash_verified",
+      "counts": {
+        "hpo-terme": 20482
+      }
+    },
+    {
+      "id": 6,
+      "source": "hpo",
+      "filename": "phenotype.hpoa",
+      "sha256": "e89aa39c8f97bf5a52c5d160f9250a603681d630ade8ec2679d84ac5aece1f72",
+      "version": "v2026-09-01",
+      "downloaded_at": "2026-11-27T13:09:59.041873+00:00",
+      "bytes": 35816037,
+      "source_url": "https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2026-09-01/phenotype.hpoa",
+      "raw_status": "present_hash_verified",
+      "counts": {
+        "hpo-annotation": 286651
+      }
+    },
+    {
+      "id": 7,
+      "source": "cim-11",
+      "filename": "SimpleTabulation-ICD-11-MMS-fr.zip",
+      "sha256": "c5c7c4a07ad007892a642afd1599314f303eac5dcee89c1d1e315fcf64fa2f0f",
+      "version": "2026-01",
+      "downloaded_at": "2026-11-27T13:10:00.441352+00:00",
+      "bytes": 4979802,
+      "source_url": "https://icdcdn.who.int/static/releasefiles/2026-01/SimpleTabulation-ICD-11-MMS-fr.zip",
+      "raw_status": "raw_absent_from_snapshot",
+      "counts": {
+        "cim-11": 37130
+      }
+    },
+    {
+      "id": 8,
+      "source": "cim-11",
+      "filename": "SimpleTabulation-ICD-11-MMS-en.zip",
+      "sha256": "f1356588f40953a83e3af2b662deab47c5e269f944d1ea4ed0cfeb2007c7cd39",
+      "version": "2026-01",
+      "downloaded_at": "2026-11-27T13:10:01.402491+00:00",
+      "bytes": 4214980,
+      "source_url": "https://icdcdn.who.int/static/releasefiles/2026-01/SimpleTabulation-ICD-11-MMS-en.zip",
+      "raw_status": "raw_absent_from_snapshot",
+      "counts": {
+        "cim-11": 37118
+      }
+    },
+    {
+      "id": 9,
+      "source": "orphadata",
+      "filename": "fr_product4.xml",
+      "sha256": "526123718342e00b1905b79ed9de265a9fc51fc8bbe57a7e3852100f65fb4bd8",
+      "version": "courante",
+      "downloaded_at": "2026-11-27T13:10:08.096000+00:00",
+      "bytes": 47999029,
+      "source_url": "https://www.orphadata.com/data/xml/fr_product4.xml",
+      "raw_status": "present_hash_verified",
+      "counts": {
+        "orphadata-maladie": 4357
+      }
+    },
+    {
+      "id": 10,
+      "source": "orphadata",
+      "filename": "en_product4.xml",
+      "sha256": "4f44e8a61201399911aa1ba44a293c0ccaa5ce11272c47d40862255cb72f6b32",
+      "version": "courante",
+      "downloaded_at": "2026-11-27T13:10:45.165040+00:00",
+      "bytes": 47893357,
+      "source_url": "https://www.orphadata.com/data/xml/en_product4.xml",
+      "raw_status": "present_hash_verified",
+      "counts": {
+        "orphadata-maladie": 4357
+      }
+    },
+    {
+      "id": 11,
+      "source": "rxnorm",
+      "filename": "RxNorm_full_prescribe_11022026.zip",
+      "sha256": "c742a6c4b2995194aa3479400e08a7c1ad707178bfc80fe9c8cd7afa693ae987",
+      "version": "2026-11-02",
+      "downloaded_at": "2026-11-27T13:11:14.795950+00:00",
+      "bytes": 75032750,
+      "source_url": "https://download.nlm.nih.gov/rxnorm/RxNorm_full_prescribe_11022026.zip",
+      "raw_status": "raw_absent_from_snapshot",
+      "counts": {
+        "rxnconso": 247388,
+        "rxnrel": 2594942,
+        "rxnsat": 3384661
+      }
+    }
+  ],
+  "index": {
+    "filename": "5cb776776b58b7ca56019862e4bbf10ffc9291acae1185c7b71c76904456e247.sqlite3",
+    "bytes": 2397794304,
+    "total_records": 6971724
+  },
+  "icd": {
+    "fr": {
+      "rows": 37130,
+      "class_kind": {
+        "chapter": 28,
+        "block": 1360,
+        "category": 35664,
+        "": 78
+      },
+      "unique_linearization_uri": 37081,
+      "empty_linearization_uri": 14,
+      "duplicate_uri_rows": 35,
+      "unique_foundation_uri": 31705,
+      "nonempty_code_rows": 35664,
+      "residual_rows": 5374,
+      "chapters": [
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1435254666",
+          "number": "01",
+          "title": "Certaines maladies infectieuses ou parasitaires"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1630407678",
+          "number": "02",
+          "title": "Tumeurs"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1766440644",
+          "number": "03",
+          "title": "Maladies du sang ou des organes hématopoïétiques"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1954798891",
+          "number": "04",
+          "title": "Maladies du système immunitaire"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/21500692",
+          "number": "05",
+          "title": "Maladies endocriniennes, nutritionnelles ou métaboliques"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/334423054",
+          "number": "06",
+          "title": "Troubles mentaux, comportementaux ou neurodéveloppementaux"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/274880002",
+          "number": "07",
+          "title": "Troubles du cycle veille-sommeil"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1296093776",
+          "number": "08",
+          "title": "Maladies du système nerveux"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/868865918",
+          "number": "09",
+          "title": "Maladies de l'appareil visuel"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1218729044",
+          "number": "10",
+          "title": "Maladies de l'oreille ou de l'apophyse mastoïde"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/426429380",
+          "number": "11",
+          "title": "Maladies de l'appareil circulatoire"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/197934298",
+          "number": "12",
+          "title": "Maladies de l'appareil respiratoire"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1256772020",
+          "number": "13",
+          "title": "Maladies de l'appareil digestif"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1639304259",
+          "number": "14",
+          "title": "Maladies de la peau"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1473673350",
+          "number": "15",
+          "title": "Maladies du système musculosquelettique ou du tissu conjonctif"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/30659757",
+          "number": "16",
+          "title": "Maladies de l'appareil génito-urinaire"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/577470983",
+          "number": "17",
+          "title": "Affections liées à la santé sexuelle"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/714000734",
+          "number": "18",
+          "title": "Grossesse, accouchement ou puerpéralité"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1306203631",
+          "number": "19",
+          "title": "Certaines affections dont l'origine se situe dans la période périnatale"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/223744320",
+          "number": "20",
+          "title": "Anomalies du développement"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1843895818",
+          "number": "21",
+          "title": "Symptômes, signes ou résultats d'examen clinique, non classés ailleurs"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/435227771",
+          "number": "22",
+          "title": "Lésions traumatiques, intoxications ou certaines autres conséquences de causes externes"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/850137482",
+          "number": "23",
+          "title": "Causes externes de morbidité ou de mortalité"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1249056269",
+          "number": "24",
+          "title": "Facteurs influant sur l'état de santé ou motifs de recours aux services de santé"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1596590595",
+          "number": "25",
+          "title": "Codes d'utilisation particulière"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/718687701",
+          "number": "26",
+          "title": "Chapitre supplémentaire Affections de Médecine traditionnelle"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/231358748",
+          "number": "V",
+          "title": "Section supplémentaire pour l'évaluation du fonctionnement"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/979408586",
+          "number": "X",
+          "title": "Codes d'extension"
+        }
+      ],
+      "parent_resolution_by_foundation_or_linearization_uri": {
+        "root_or_no_parent": 170,
+        "unique_candidate": 36729,
+        "ambiguous_candidate": 231
+      }
+    },
+    "en": {
+      "rows": 37118,
+      "class_kind": {
+        "chapter": 28,
+        "block": 1360,
+        "category": 35664,
+        "": 66
+      },
+      "unique_linearization_uri": 37067,
+      "empty_linearization_uri": 17,
+      "duplicate_uri_rows": 34,
+      "unique_foundation_uri": 31703,
+      "nonempty_code_rows": 35664,
+      "residual_rows": 5374,
+      "chapters": [
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1435254666",
+          "number": "01",
+          "title": "Certain infectious or parasitic diseases"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1630407678",
+          "number": "02",
+          "title": "Neoplasms"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1766440644",
+          "number": "03",
+          "title": "Diseases of the blood or blood-forming organs"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1954798891",
+          "number": "04",
+          "title": "Diseases of the immune system"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/21500692",
+          "number": "05",
+          "title": "Endocrine, nutritional or metabolic diseases"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/334423054",
+          "number": "06",
+          "title": "Mental, behavioural or neurodevelopmental disorders"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/274880002",
+          "number": "07",
+          "title": "Sleep-wake disorders"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1296093776",
+          "number": "08",
+          "title": "Diseases of the nervous system"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/868865918",
+          "number": "09",
+          "title": "Diseases of the visual system"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1218729044",
+          "number": "10",
+          "title": "Diseases of the ear or mastoid process"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/426429380",
+          "number": "11",
+          "title": "Diseases of the circulatory system"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/197934298",
+          "number": "12",
+          "title": "Diseases of the respiratory system"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1256772020",
+          "number": "13",
+          "title": "Diseases of the digestive system"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1639304259",
+          "number": "14",
+          "title": "Diseases of the skin"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1473673350",
+          "number": "15",
+          "title": "Diseases of the musculoskeletal system or connective tissue"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/30659757",
+          "number": "16",
+          "title": "Diseases of the genitourinary system"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/577470983",
+          "number": "17",
+          "title": "Conditions related to sexual health"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/714000734",
+          "number": "18",
+          "title": "Pregnancy, childbirth or the puerperium"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1306203631",
+          "number": "19",
+          "title": "Certain conditions originating in the perinatal period"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/223744320",
+          "number": "20",
+          "title": "Developmental anomalies"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1843895818",
+          "number": "21",
+          "title": "Symptoms, signs or clinical findings, not elsewhere classified"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/435227771",
+          "number": "22",
+          "title": "Injury, poisoning or certain other consequences of external causes"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/850137482",
+          "number": "23",
+          "title": "External causes of morbidity or mortality"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1249056269",
+          "number": "24",
+          "title": "Factors influencing health status or contact with health services"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/1596590595",
+          "number": "25",
+          "title": "Codes for special purposes"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/718687701",
+          "number": "26",
+          "title": "Supplementary Chapter Traditional Medicine Conditions"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/231358748",
+          "number": "V",
+          "title": "Supplementary section for functioning assessment"
+        },
+        {
+          "uri": "http://id.who.int/icd/release/11/mms/979408586",
+          "number": "X",
+          "title": "Extension Codes"
+        }
+      ],
+      "parent_resolution_by_foundation_or_linearization_uri": {
+        "root_or_no_parent": 143,
+        "unique_candidate": 36874,
+        "ambiguous_candidate": 101
+      }
+    },
+    "alignment": {
+      "both": 37065,
+      "fr_only": 16,
+      "en_only": 2
+    }
+  },
+  "hpo": {
+    "term_rows": 20482,
+    "obsolete": 588,
+    "annotation_rows": 286651,
+    "distinct_disease_ids": 12880,
+    "disease_ids_by_namespace": {
+      "OMIM": 8478,
+      "ORPHA": 4355,
+      "DECIPHER": 47
+    },
+    "negative_annotation_rows": 733,
+    "frequency_populated": 223255,
+    "aspect": {
+      "P": 268906,
+      "C": 8559,
+      "I": 8978,
+      "M": 77,
+      "H": 131
+    }
+  },
+  "orpha": {
+    "fr": {
+      "rows": 4357,
+      "unique_codes": 4357,
+      "association_rows": 116664,
+      "type": {
+        "Maladie": 2393,
+        "Syndrome  malformatif": 1349,
+        "Groupe clinique": 8,
+        "Sous-type clinique": 296,
+        "Sous-type étiologique": 82,
+        "Anomalie morphologique": 165,
+        "Syndrome clinique": 29,
+        "Anomalie biologique": 4,
+        "Sous-type histo-pathologique": 5,
+        "Situation clinique particulière dans une maladie ou un syndrome": 25,
+        "Catégorie": 1
+      }
+    },
+    "en": {
+      "rows": 4357,
+      "unique_codes": 4357,
+      "association_rows": 116664,
+      "type": {
+        "Disease": 2393,
+        "Malformation syndrome": 1349,
+        "Clinical group": 8,
+        "Clinical subtype": 296,
+        "Etiological subtype": 82,
+        "Morphological anomaly": 165,
+        "Clinical syndrome": 29,
+        "Biological anomaly": 4,
+        "Histopathological subtype": 5,
+        "Particular clinical situation in a disease or syndrome": 25,
+        "Category": 1
+      }
+    },
+    "alignment": {
+      "both": 4357,
+      "fr_only": 0,
+      "en_only": 0
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "format": "arketype.structure-candidate/1.0-non-normatif",
+  "id_type": "ARK-01",
+  "forme": "referentiel-semantique",
+  "statut": "illustration-non-canonique",
+  "n_est_pas_un_artefact_enregistre": true,
+  "intention": "Connected concepts, entities and sourced relationships. Reusable knowledge stores, dictionaries, educational and cultural references.",
+  "primitives_possibles": [
+    "referents",
+    "types",
+    "relations_typees",
+    "assertions_contextualisees",
+    "sources",
+    "provenance"
+  ],
+  "contraintes_a_preserver": [
+    "Distinguish assertions from instructional projections and record sources."
+  ],
+  "exemple_payload_vide": {
+    "referents": [],
+    "types": [],
+    "relations": [],
+    "assertions": [],
+    "evidences": [],
+    "vues_derivees": []
+  },
+  "contrat_logique": "a_definir_pour_un_domaine_reel",
+  "bibliotheque": "Arketype 1.2.2 (English edition)"
+}

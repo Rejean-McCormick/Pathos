@@ -1,0 +1,515 @@
+{
+  "format": "kristal.source-catalog/2.0.0",
+  "sources": [
+    {
+      "id": "medical-source-5",
+      "title": "hp.obo",
+      "kind": "dataset",
+      "locator": "https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2026-09-01/hp.obo",
+      "version_or_date": "v2026-09-01",
+      "sha256": "93dace952fcb3ec4728818857f6ba76bc2d5312f4d83266519b8694b8e798f22",
+      "authority_scope": "phenotype ontology and annotations",
+      "notes": "present_hash_verified; candidate source, rights and domain admission pending; not a registered logical artifact."
+    },
+    {
+      "id": "medical-source-6",
+      "title": "phenotype.hpoa",
+      "kind": "dataset",
+      "locator": "https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2026-09-01/phenotype.hpoa",
+      "version_or_date": "v2026-09-01",
+      "sha256": "e89aa39c8f97bf5a52c5d160f9250a603681d630ade8ec2679d84ac5aece1f72",
+      "authority_scope": "phenotype ontology and annotations",
+      "notes": "present_hash_verified; candidate source, rights and domain admission pending; not a registered logical artifact."
+    },
+    {
+      "id": "medical-source-7",
+      "title": "SimpleTabulation-ICD-11-MMS-fr.zip",
+      "kind": "dataset",
+      "locator": "https://icdcdn.who.int/static/releasefiles/2026-01/SimpleTabulation-ICD-11-MMS-fr.zip",
+      "version_or_date": "2026-01",
+      "sha256": "c5c7c4a07ad007892a642afd1599314f303eac5dcee89c1d1e315fcf64fa2f0f",
+      "authority_scope": "WHO MMS classification",
+      "notes": "raw_absent_from_snapshot; candidate source, rights and domain admission pending; not a registered logical artifact."
+    },
+    {
+      "id": "medical-source-8",
+      "title": "SimpleTabulation-ICD-11-MMS-en.zip",
+      "kind": "dataset",
+      "locator": "https://icdcdn.who.int/static/releasefiles/2026-01/SimpleTabulation-ICD-11-MMS-en.zip",
+      "version_or_date": "2026-01",
+      "sha256": "f1356588f40953a83e3af2b662deab47c5e269f944d1ea4ed0cfeb2007c7cd39",
+      "authority_scope": "WHO MMS classification",
+      "notes": "raw_absent_from_snapshot; candidate source, rights and domain admission pending; not a registered logical artifact."
+    },
+    {
+      "id": "medical-source-9",
+      "title": "fr_product4.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/fr_product4.xml",
+      "version_or_date": "2026-11-27T13:10:08.096000+00:00",
+      "sha256": "526123718342e00b1905b79ed9de265a9fc51fc8bbe57a7e3852100f65fb4bd8",
+      "authority_scope": "rare disorder phenotype annotations",
+      "notes": "present_hash_verified; candidate source, rights and domain admission pending; not a registered logical artifact."
+    },
+    {
+      "id": "medical-source-10",
+      "title": "en_product4.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product4.xml",
+      "version_or_date": "2026-11-27T13:10:45.165040+00:00",
+      "sha256": "4f44e8a61201399911aa1ba44a293c0ccaa5ce11272c47d40862255cb72f6b32",
+      "authority_scope": "rare disorder phenotype annotations",
+      "notes": "present_hash_verified; candidate source, rights and domain admission pending; not a registered logical artifact."
+    },
+    {
+      "id": "acquisition-source-01",
+      "title": "mondo.json",
+      "kind": "dataset",
+      "locator": "https://github.com/monarch-initiative/mondo/releases/latest/download/mondo.json",
+      "version_or_date": "2026-12-02T22:51:33.7465109Z",
+      "sha256": "dbd44dd0fa449bb854f155ad61f52e6d289ad086d47a806c915979813d671030",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-02",
+      "title": "mondo.obo",
+      "kind": "dataset",
+      "locator": "https://github.com/monarch-initiative/mondo/releases/latest/download/mondo.obo",
+      "version_or_date": "2026-12-02T22:51:36.0182969Z",
+      "sha256": "925a531c463303ea2c00e00ba9c9b36a9651ffcea288134f0bc5c40ee50d65b9",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-03",
+      "title": "en_product1.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product1.xml",
+      "version_or_date": "2026-12-02T22:51:39.9360916Z",
+      "sha256": "df8d562a0c6011af36a74eb4000ce81ca7d723e8031010819fb71727c0962bbb",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-04",
+      "title": "fr_product1.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/fr_product1.xml",
+      "version_or_date": "2026-12-02T22:51:43.5061534Z",
+      "sha256": "d494e25cf417bd6c5b4706470bd411517e8be4e84cf9837699ecc1bbdb8ac273",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-05",
+      "title": "en_product3_146.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_146.xml",
+      "version_or_date": "2026-12-02T22:52:11.4429174Z",
+      "sha256": "4ee19ff4089c135282763de8d6debeef70874faaf51c7e6a6c4d87141f7b93a7",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-06",
+      "title": "en_product3_147.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_147.xml",
+      "version_or_date": "2026-12-02T22:52:12.8828299Z",
+      "sha256": "6820647bc62f68e7a997917f2edee186fa1f8caf68f29b97a7da9eebba135dd4",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-07",
+      "title": "en_product3_148.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_148.xml",
+      "version_or_date": "2026-12-02T22:52:13.9098103Z",
+      "sha256": "b71ba21d42e30ed3bf62447b6263b35e7d03685e3a5900306c81740d30459614",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-08",
+      "title": "en_product3_150.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_150.xml",
+      "version_or_date": "2026-12-02T22:52:15.0298377Z",
+      "sha256": "8fee2d807f50ecbfa3c524d178011f8204a4a9b298ccd362c03844b6f29fca98",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-09",
+      "title": "en_product3_152.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_152.xml",
+      "version_or_date": "2026-12-02T22:52:15.9237659Z",
+      "sha256": "6f3dd4a4df04c380f01852e83de53e38fdce44562216958d2e7a16ff5d6e3239",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-10",
+      "title": "en_product3_156.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_156.xml",
+      "version_or_date": "2026-12-02T22:52:17.7218576Z",
+      "sha256": "d2e8007b80e2d776d6f7b9359f63ef098a6c67b65f3b6e09f5e26107e8adb1fd",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-11",
+      "title": "en_product3_181.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_181.xml",
+      "version_or_date": "2026-12-02T22:52:19.1543510Z",
+      "sha256": "9b8c7234d5c44179940d11c50c58caa345d72244382eb408d4be01a91a61ec62",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-12",
+      "title": "en_product3_182.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_182.xml",
+      "version_or_date": "2026-12-02T22:52:20.0057751Z",
+      "sha256": "37b9af2a5b4eb0f96ccbdfffe37a9fea84394f6fb8ec2f851b364321893f32f9",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-13",
+      "title": "en_product3_183.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_183.xml",
+      "version_or_date": "2026-12-02T22:52:20.7819121Z",
+      "sha256": "0f0006f5182b5cda14570b6ca1838ffd6645e7049595d3802f375d6585e52fb0",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-14",
+      "title": "en_product3_184.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_184.xml",
+      "version_or_date": "2026-12-02T22:52:21.6836330Z",
+      "sha256": "6616bb426a867d51be08cbc84ab00cacb0b07453650083c6c4f3cdb60ffd1e4c",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-15",
+      "title": "en_product3_185.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_185.xml",
+      "version_or_date": "2026-12-02T22:52:22.5738965Z",
+      "sha256": "530bb54c0f9a33040c6293337705b5fc4221618364f4be480babfa1eb90cef64",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-16",
+      "title": "en_product3_186.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_186.xml",
+      "version_or_date": "2026-12-02T22:52:23.2903401Z",
+      "sha256": "e0ef973d0e27900dfccf9cede2fef817702df77395555132995892f1979f1f30",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-17",
+      "title": "en_product3_187.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_187.xml",
+      "version_or_date": "2026-12-02T22:52:24.4497326Z",
+      "sha256": "7c6cd016af9cb9d588064aa19944614b67c2217098c7768e40d3504fcda0e03f",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-18",
+      "title": "en_product3_188.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_188.xml",
+      "version_or_date": "2026-12-02T22:52:25.3791723Z",
+      "sha256": "aa02ca3906a6d77c20f4cba4e9ed669a75b466e9582f8d93fbb046c14272209f",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-19",
+      "title": "en_product3_189.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_189.xml",
+      "version_or_date": "2026-12-02T22:52:26.4918030Z",
+      "sha256": "af040761b132e3c40fb5e96fba5ec5be843afa4a0897c34acc310b8fa410ddb5",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-20",
+      "title": "en_product3_193.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_193.xml",
+      "version_or_date": "2026-12-02T22:52:27.5582703Z",
+      "sha256": "982bbdd735bb362bf525ea3251d4838af62cff1364aef4c030367473e0bf1b5d",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-21",
+      "title": "en_product3_194.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_194.xml",
+      "version_or_date": "2026-12-02T22:52:28.6015681Z",
+      "sha256": "b43e7ffafa56c678a0408cdff025197d4ee149f4a6d0443d125ead3f53303e4d",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-22",
+      "title": "en_product3_195.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_195.xml",
+      "version_or_date": "2026-12-02T22:52:29.4755741Z",
+      "sha256": "c3d1a40af2ddd9943f19e7c5dc00389c8f1eb3932805f8729e2f05210ed23c24",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-23",
+      "title": "en_product3_196.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_196.xml",
+      "version_or_date": "2026-12-02T22:52:30.3855838Z",
+      "sha256": "6e4c3a2f97a12cecb9047630606028637d8afc1ef1b9bf7369e5ee1ce17e9f35",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-24",
+      "title": "en_product3_197.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_197.xml",
+      "version_or_date": "2026-12-02T22:52:31.0573156Z",
+      "sha256": "a3ac938bbf8ec6049d9fa85cbab14740a9ad4d47a2d702c5272e7fe57e6e64fd",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-25",
+      "title": "en_product3_198.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_198.xml",
+      "version_or_date": "2026-12-02T22:52:31.9765003Z",
+      "sha256": "379ec48dcb2615096be4a27da61efc02fdba896d77123e9875975685f8114a8c",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-26",
+      "title": "en_product3_199.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_199.xml",
+      "version_or_date": "2026-12-02T22:52:32.9932395Z",
+      "sha256": "bb7cccffe48739825c8df5cbfc4120e4aef2a279c73155f2a03bda538f59bc16",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-27",
+      "title": "en_product3_200.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_200.xml",
+      "version_or_date": "2026-12-02T22:52:33.9069620Z",
+      "sha256": "6257547c5240ddd312332583c4b257dbbe4ac9647c31a153117ecab7541624c5",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-28",
+      "title": "en_product3_201.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_201.xml",
+      "version_or_date": "2026-12-02T22:52:34.7507221Z",
+      "sha256": "82cfb106e1b013f103308bab9c4e4148ab99493f5232e36f8411db4a35758daa",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-29",
+      "title": "en_product3_202.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_202.xml",
+      "version_or_date": "2026-12-02T22:52:35.8624040Z",
+      "sha256": "d6e47a48ab1261aa3544b76c1c42474053255b3160f29dc37b3e1e3875e11e59",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-30",
+      "title": "en_product3_203.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_203.xml",
+      "version_or_date": "2026-12-02T22:52:36.6202313Z",
+      "sha256": "7707dadee052e6bf66d5eb63d960d04d27ef0ba2400fb448989ecc5eb63d6d7d",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-31",
+      "title": "en_product3_204.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_204.xml",
+      "version_or_date": "2026-12-02T22:52:37.3121210Z",
+      "sha256": "22ed23b50ce42fb6aea2ac2857e0b3afdd3816fcb9cdc5e59ab12a8aa46fa3b8",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-32",
+      "title": "en_product3_205.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_205.xml",
+      "version_or_date": "2026-12-02T22:52:38.2665445Z",
+      "sha256": "984aa0bc033ceac8ba0d985cdf56cfb27035b5eefd651ca3ec5e5674c017261a",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-33",
+      "title": "en_product3_209.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_209.xml",
+      "version_or_date": "2026-12-02T22:52:39.2253173Z",
+      "sha256": "fdde99945f3394f07767f7a1179ceeb9d5386c6cd4220032cc279c899115a76e",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-34",
+      "title": "en_product3_212.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_212.xml",
+      "version_or_date": "2026-12-02T22:52:39.7010330Z",
+      "sha256": "061473ebc471e1fab3f026caf3b18ce1e80319df1d1f38b37d52f5d51e6380a7",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-35",
+      "title": "en_product3_216.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_216.xml",
+      "version_or_date": "2026-12-02T22:52:40.2429200Z",
+      "sha256": "decf226a07cd43e0bad7640b10def8da1feb45db8dbfc49f3fb3530134ba6947",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-36",
+      "title": "en_product3_231.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_231.xml",
+      "version_or_date": "2026-12-02T22:52:40.9532514Z",
+      "sha256": "271ef4beaaf00f6b537871b4b723e5c49a4be31ad9811343e155d619d751915b",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-37",
+      "title": "en_product3_233.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_233.xml",
+      "version_or_date": "2026-12-02T22:52:42.0602266Z",
+      "sha256": "59267c92529cc821e8e4f038214e7efe1d43b118d886dbca172ff29c48c393d3",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-38",
+      "title": "en_product3_235.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product3_235.xml",
+      "version_or_date": "2026-12-02T22:52:42.5138526Z",
+      "sha256": "c7b46ad3775725e993da76727acd44319bab6f030b6c960fa73c92888ed9954e",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-39",
+      "title": "en_product9_prev.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product9_prev.xml",
+      "version_or_date": "2026-12-02T22:51:47.0359987Z",
+      "sha256": "6b492b3cc61e5a0327de12f59386a07a071760a938d0bbd8f525bc4a5f71b7f0",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-40",
+      "title": "fr_product9_prev.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/fr_product9_prev.xml",
+      "version_or_date": "2026-12-02T22:51:49.2651513Z",
+      "sha256": "2658c2fcc43c30c9351475c86053d290a2ab93725b9f1217fb7ae1fc62545c34",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-41",
+      "title": "en_product6.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product6.xml",
+      "version_or_date": "2026-12-02T22:51:55.0004666Z",
+      "sha256": "f1c039f78683beea7ca5b34d1c01c4ec98f80e8ca488eee69770074db1020e39",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-42",
+      "title": "en_product7.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product7.xml",
+      "version_or_date": "2026-12-02T22:51:45.1583097Z",
+      "sha256": "63d0e31a72141a9efe6746f8fd82c2bae67b4212809a49557a2229fe02cc4a74",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-43",
+      "title": "en_product9_ages.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/en_product9_ages.xml",
+      "version_or_date": "2026-12-02T22:51:51.2613922Z",
+      "sha256": "38fef7e9e398addb147e57df7bb523e5ef072e03c0208ae81b37a2fd200af1ab",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-44",
+      "title": "fr_product9_ages.xml",
+      "kind": "dataset",
+      "locator": "https://www.orphadata.com/data/xml/fr_product9_ages.xml",
+      "version_or_date": "2026-12-02T22:51:52.7771247Z",
+      "sha256": "a5d3f22223d895483c483ca788380b7868e127c1d7e7cf72df649f46edff2598",
+      "authority_scope": "source terminology and evidence; see acquisition audit",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    },
+    {
+      "id": "acquisition-source-45",
+      "title": "icdapi-setup-2.6.0.msi",
+      "kind": "software",
+      "locator": "https://icdcdn.who.int/icdapibinaries/icdapi-setup-2.6.0.msi",
+      "version_or_date": "2026-12-02T22:52:10.6594680Z",
+      "sha256": "bc487c9196c3034b8409f027da774b149a5ff710841ad8e6fec3f7d6dcd5b871",
+      "authority_scope": "software distribution only; not extracted Foundation",
+      "notes": "Receipt and audit agree; candidate source only. Date is acquisition date, not release. No rights clearance, clinical qualification or canonical admission."
+    }
+  ]
+}

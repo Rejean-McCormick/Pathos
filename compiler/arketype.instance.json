@@ -1,0 +1,17 @@
+{
+  "format": "arketype.instance-origin/1.0-non-normatif",
+  "library_version": "1.6.0",
+  "primary_archetype": "referentiel-semantique",
+  "use_case_profile": null,
+  "assembly_recipe": null,
+  "additional_archetypes": [
+    "taxonomie-classification"
+  ],
+  "state_ref_at_initialization": "urn:kristal:state:pathos",
+  "authoring_kit_reference": "4.0.0-draft.3",
+  "externally_verified_framework_pin": false,
+  "v11_readiness": "identity_registry_and_graph_not_created",
+  "status": "stub_no_domain_assertions",
+  "published": false,
+  "authorized_for_publication": false
+}

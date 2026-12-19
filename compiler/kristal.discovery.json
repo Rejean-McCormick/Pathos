@@ -1,0 +1,28 @@
+{
+  "format": "kristal.discovery/1.0",
+  "state_ref": "urn:kristal:state:pathos",
+  "classification": {
+    "arketype_version": "1.6.0",
+    "arketype_origin_slug": "referentiel-semantique",
+    "usage_slug": null,
+    "classification_source": "arketype.instance.json-unverified"
+  },
+  "data_layout": {
+    "state_architecture": "kristal.state/9.0",
+    "native_kind": "referentiel_contextualise",
+    "organization": "unknown",
+    "materialization_profiles": [],
+    "inventory_ref": "derived/reader-inventory.json"
+  },
+  "reader": {
+    "profile": "kristal.reader/generic-v1",
+    "hints_ref": "derived/reader-profile.json"
+  },
+  "size": {
+    "class": "tiny",
+    "tracked_local_bytes": 0,
+    "completeness": "measured_referenced_local_files"
+  },
+  "source_fingerprint": "sha256:234e1cac30fb893632130a39dfacce83dc961f224a588ec1f81fb71c04bf0798",
+  "authority": "noncanonical_derived_metadata_not_access_or_publication_authority"
+}

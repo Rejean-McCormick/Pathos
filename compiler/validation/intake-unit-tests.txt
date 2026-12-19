@@ -1,0 +1,9 @@
+test_linearisation_cycle_reference (test_pathos_intake.SourceIntakeTests.test_linearisation_cycle_reference) ... ok
+test_mapping_kept_candidate (test_pathos_intake.SourceIntakeTests.test_mapping_kept_candidate) ... ok
+test_multiple_parents_preserved (test_pathos_intake.SourceIntakeTests.test_multiple_parents_preserved) ... ok
+test_unresolved_endpoints_quarantined (test_pathos_intake.SourceIntakeTests.test_unresolved_endpoints_quarantined) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.003s
+
+OK

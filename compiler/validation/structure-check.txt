@@ -1,0 +1,2 @@
+OK: Local Kristal is structurally coherent: v9 semantic state + optional derived AI read layer + optional v10 hosting envelope.
+NOTE: this does not establish semantic truth or replace independent KristalDiag/framework qualification.

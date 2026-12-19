@@ -1,0 +1,18 @@
+{
+  "format": "arketype.v11-readiness/1.0-non-canonical",
+  "framework_baseline": "11.0.0-draft.4",
+  "authoring_kit_baseline": "4.0.0-draft.4",
+  "state": "private_compilation_complete_wikidata_claim_alignment_pending",
+  "strict_v11_enabled": false,
+  "no_provisional_wikidata_qids": true,
+  "do_not_infer_identity_from_words": true,
+  "steps": [
+    "Reconcile against existing Wikidata Q/P claims; use the owner-ratified aligned namespace under the normative Framework/Kit rules. No independent medical identity numbering.",
+    "Prepare strict v11 canonical graph, distinct lexical catalog and reviewed Wikidata crosswalk.",
+    "Register graph/registry/crosswalk/catalog as new v9 logical artifacts.",
+    "Run tools/kristal.py enable-v11 with registered paths, then check-v11, check and build-v9.",
+    "Use diK for separately versioned lexical completeness reports and reviewed conversion plans."
+  ],
+  "publication_authorized": false,
+  "qualification_scope": "official example and synthetic reviewed native hierarchy export; real medical candidate SQLite integrity only"
+}

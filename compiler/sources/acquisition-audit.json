@@ -1,0 +1,1958 @@
+{
+  "audit_date": "2026-12-02",
+  "archive": "Sources.zip",
+  "archive_sha256": "2a1b98bfb7bfeed486731f8581cbc53728c8081045578dea03232ee1e21be571",
+  "summary": {
+    "data_files": 45,
+    "receipt_hash_matches": 45,
+    "uncompressed_data_bytes": 459953602,
+    "xml_parsed": 42
+  },
+  "files": [
+    {
+      "path": "Sources/MONDO/mondo.json",
+      "bytes": 108029318,
+      "sha256": "dbd44dd0fa449bb854f155ad61f52e6d289ad086d47a806c915979813d671030",
+      "receipt_matches": true
+    },
+    {
+      "path": "Sources/MONDO/mondo.obo",
+      "bytes": 53435198,
+      "sha256": "925a531c463303ea2c00e00ba9c9b36a9651ffcea288134f0bc5c40ee50d65b9",
+      "receipt_matches": true
+    },
+    {
+      "path": "Sources/Orphanet/Alignments/en_product1.xml",
+      "bytes": 54026799,
+      "sha256": "df8d562a0c6011af36a74eb4000ce81ca7d723e8031010819fb71727c0962bbb",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:53:50",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "DisorderList": 1,
+          "Disorder": 11645,
+          "OrphaCode": 14274,
+          "ExpertLink": 11645,
+          "Name": 167321,
+          "DisorderFlagList": 11645,
+          "DisorderFlag": 14051,
+          "Value": 14051,
+          "Label": 14051,
+          "SynonymList": 11645,
+          "Synonym": 15307,
+          "DisorderType": 11645,
+          "DisorderGroup": 11645,
+          "ExternalReferenceList": 11645,
+          "ExternalReference": 52456,
+          "Source": 52456,
+          "Reference": 52456,
+          "DisorderMappingRelation": 52456,
+          "DisorderMappingICDRelation": 52456,
+          "DisorderMappingValidationStatus": 52456,
+          "DisorderMappingICDRefUrl": 52456,
+          "DisorderMappingICDRefUri": 52456,
+          "DisorderDisorderAssociationList": 11645,
+          "SummaryInformationList": 11645,
+          "SummaryInformation": 10832,
+          "TextSectionList": 10832,
+          "TextSection": 6898,
+          "TextSectionType": 6898,
+          "Contents": 6898,
+          "DisorderDisorderAssociation": 2629,
+          "TargetDisorder": 2629,
+          "RootDisorder": 2629,
+          "DisorderDisorderAssociationType": 2629,
+          "TextAuto": 3934,
+          "Info": 3934
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "records": 11645,
+        "distinct_orpha_codes": 11645,
+        "types": {
+          "Disease": 4773,
+          "Malformation syndrome": 2064,
+          "Clinical subtype": 1103,
+          "Clinical group": 498,
+          "Category": 2175,
+          "Particular clinical situation in a disease or syndrome": 72,
+          "Morphological anomaly": 532,
+          "Etiological subtype": 290,
+          "Biological anomaly": 17,
+          "Clinical syndrome": 57,
+          "Histopathological subtype": 64
+        },
+        "external_reference_counts": {
+          "ICD-10": 8450,
+          "ICD-11": 6868,
+          "MONDO": 9979,
+          "OMIM": 8745,
+          "UMLS": 9586,
+          "MeSH": 3209,
+          "GARD": 3825,
+          "MedDRA": 1794
+        },
+        "mapping_relation_counts": {
+          "NTBT (ORPHAcode is narrower than the targeted code used to represent it)": 12994,
+          "E (Exact mapping: the two concepts are equivalent)": 34278,
+          "BTNT (ORPHAcode is broader than the targeted code used to represent it)": 5144,
+          "ND (not yet decided/unable to decide: the alignment cannot be qualified by any of the existing labels)": 40
+        }
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Alignments/fr_product1.xml",
+      "bytes": 55227030,
+      "sha256": "d494e25cf417bd6c5b4706470bd411517e8be4e84cf9837699ecc1bbdb8ac273",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:59:13",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "DisorderList": 1,
+          "Disorder": 11645,
+          "OrphaCode": 14274,
+          "ExpertLink": 11645,
+          "Name": 167301,
+          "DisorderFlagList": 11645,
+          "DisorderFlag": 14051,
+          "Value": 14051,
+          "Label": 14051,
+          "SynonymList": 11645,
+          "Synonym": 14520,
+          "DisorderType": 11645,
+          "DisorderGroup": 11645,
+          "ExternalReferenceList": 11645,
+          "ExternalReference": 52456,
+          "Source": 52456,
+          "Reference": 52456,
+          "DisorderMappingRelation": 52456,
+          "DisorderMappingICDRelation": 52456,
+          "DisorderMappingValidationStatus": 52456,
+          "DisorderMappingICDRefUrl": 52456,
+          "DisorderMappingICDRefUri": 52456,
+          "DisorderDisorderAssociationList": 11645,
+          "SummaryInformationList": 11645,
+          "SummaryInformation": 10813,
+          "TextSectionList": 10813,
+          "TextSection": 6878,
+          "TextSectionType": 6878,
+          "Contents": 6878,
+          "DisorderDisorderAssociation": 2629,
+          "TargetDisorder": 2629,
+          "RootDisorder": 2629,
+          "DisorderDisorderAssociationType": 2629,
+          "TextAuto": 3935,
+          "Info": 3935
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "records": 11645,
+        "distinct_orpha_codes": 11645,
+        "types": {
+          "Maladie": 4773,
+          "Syndrome  malformatif": 2064,
+          "Sous-type clinique": 1103,
+          "Groupe clinique": 498,
+          "Catégorie": 2175,
+          "Situation clinique particulière dans une maladie ou un syndrome": 72,
+          "Anomalie morphologique": 532,
+          "Sous-type étiologique": 290,
+          "Anomalie biologique": 17,
+          "Syndrome clinique": 57,
+          "Sous-type histo-pathologique": 64
+        },
+        "external_reference_counts": {
+          "ICD-10": 8450,
+          "ICD-11": 6868,
+          "MONDO": 9979,
+          "OMIM": 8745,
+          "UMLS": 9586,
+          "MeSH": 3209,
+          "GARD": 3825,
+          "MedDRA": 1794
+        },
+        "mapping_relation_counts": {
+          "NTBT (Le code ORPHA est plus restreint que le code cible utilisé pour le représenter)": 12994,
+          "E (Alignement exact: les deux concepts sont équivalents)": 34278,
+          "BTNT (Le code ORPHA est plus large que le code cible utilisé pour le représenter)": 5144,
+          "ND (Non décidé/impossible de décider: l'alignement ne peut être qualifié avec les mentions existantes)": 40
+        }
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_146.xml",
+      "bytes": 208486,
+      "sha256": "4ee19ff4089c135282763de8d6debeef70874faaf51c7e6a6c4d87141f7b93a7",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:54:04",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 547,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 273,
+          "Disorder": 273,
+          "OrphaCode": 273,
+          "ExpertLink": 273,
+          "DisorderType": 273,
+          "ClassificationNodeChildList": 273
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare cardiac diseases",
+        "node_occurrences": 273,
+        "distinct_orpha_codes": 246,
+        "distinct_edges": 266
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_147.xml",
+      "bytes": 5029690,
+      "sha256": "6820647bc62f68e7a997917f2edee186fa1f8caf68f29b97a7da9eebba135dd4",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:54:10",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 13283,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 6641,
+          "Disorder": 6641,
+          "OrphaCode": 6641,
+          "ExpertLink": 6641,
+          "DisorderType": 6641,
+          "ClassificationNodeChildList": 6641
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare developmental anomalies during embryogenesis",
+        "node_occurrences": 6641,
+        "distinct_orpha_codes": 3932,
+        "distinct_edges": 5616
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_148.xml",
+      "bytes": 219314,
+      "sha256": "b71ba21d42e30ed3bf62447b6263b35e7d03685e3a5900306c81740d30459614",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:54:16",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 597,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 298,
+          "Disorder": 298,
+          "OrphaCode": 298,
+          "ExpertLink": 298,
+          "DisorderType": 298,
+          "ClassificationNodeChildList": 298
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare cardiac malformations",
+        "node_occurrences": 298,
+        "distinct_orpha_codes": 263,
+        "distinct_edges": 268
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_150.xml",
+      "bytes": 909135,
+      "sha256": "8fee2d807f50ecbfa3c524d178011f8204a4a9b298ccd362c03844b6f29fca98",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:54:22",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 2429,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 1214,
+          "Disorder": 1214,
+          "OrphaCode": 1214,
+          "ExpertLink": 1214,
+          "DisorderType": 1214,
+          "ClassificationNodeChildList": 1214
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare inborn errors of metabolism",
+        "node_occurrences": 1214,
+        "distinct_orpha_codes": 1132,
+        "distinct_edges": 1182
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_152.xml",
+      "bytes": 314685,
+      "sha256": "6f3dd4a4df04c380f01852e83de53e38fdce44562216958d2e7a16ff5d6e3239",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:54:27",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 847,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 423,
+          "Disorder": 423,
+          "OrphaCode": 423,
+          "ExpertLink": 423,
+          "DisorderType": 423,
+          "ClassificationNodeChildList": 423
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare gastroenterological diseases",
+        "node_occurrences": 423,
+        "distinct_orpha_codes": 386,
+        "distinct_edges": 413
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_156.xml",
+      "bytes": 15716771,
+      "sha256": "d2e8007b80e2d776d6f7b9359f63ef098a6c67b65f3b6e09f5e26107e8adb1fd",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:54:32",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 39191,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 19595,
+          "Disorder": 19595,
+          "OrphaCode": 19595,
+          "ExpertLink": 19595,
+          "DisorderType": 19595,
+          "ClassificationNodeChildList": 19595
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare genetic diseases",
+        "node_occurrences": 19595,
+        "distinct_orpha_codes": 7100,
+        "distinct_edges": 12627
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_181.xml",
+      "bytes": 4530714,
+      "sha256": "9b8c7234d5c44179940d11c50c58caa345d72244382eb408d4be01a91a61ec62",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:54:43",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 11769,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 5884,
+          "Disorder": 5884,
+          "OrphaCode": 5884,
+          "ExpertLink": 5884,
+          "DisorderType": 5884,
+          "ClassificationNodeChildList": 5884
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare neurological diseases",
+        "node_occurrences": 5884,
+        "distinct_orpha_codes": 3502,
+        "distinct_edges": 4675
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_182.xml",
+      "bytes": 190016,
+      "sha256": "37b9af2a5b4eb0f96ccbdfffe37a9fea84394f6fb8ec2f851b364321893f32f9",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:54:50",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 515,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 257,
+          "Disorder": 257,
+          "OrphaCode": 257,
+          "ExpertLink": 257,
+          "DisorderType": 257,
+          "ClassificationNodeChildList": 257
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare abdominal surgical diseases",
+        "node_occurrences": 257,
+        "distinct_orpha_codes": 241,
+        "distinct_edges": 252
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_183.xml",
+      "bytes": 165849,
+      "sha256": "0f0006f5182b5cda14570b6ca1838ffd6645e7049595d3802f375d6585e52fb0",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:54:55",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 483,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 241,
+          "Disorder": 241,
+          "OrphaCode": 241,
+          "ExpertLink": 241,
+          "DisorderType": 241,
+          "ClassificationNodeChildList": 241
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare hepatic diseases",
+        "node_occurrences": 241,
+        "distinct_orpha_codes": 235,
+        "distinct_edges": 240
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_184.xml",
+      "bytes": 225199,
+      "sha256": "6616bb426a867d51be08cbc84ab00cacb0b07453650083c6c4f3cdb60ffd1e4c",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:55:00",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 595,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 297,
+          "Disorder": 297,
+          "OrphaCode": 297,
+          "ExpertLink": 297,
+          "DisorderType": 297,
+          "ClassificationNodeChildList": 297
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare respiratory diseases",
+        "node_occurrences": 297,
+        "distinct_orpha_codes": 293,
+        "distinct_edges": 296
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_185.xml",
+      "bytes": 186332,
+      "sha256": "530bb54c0f9a33040c6293337705b5fc4221618364f4be480babfa1eb90cef64",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:55:06",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 493,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 246,
+          "Disorder": 246,
+          "OrphaCode": 246,
+          "ExpertLink": 246,
+          "DisorderType": 246,
+          "ClassificationNodeChildList": 246
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare urogenital diseases",
+        "node_occurrences": 246,
+        "distinct_orpha_codes": 232,
+        "distinct_edges": 242
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_186.xml",
+      "bytes": 67467,
+      "sha256": "e0ef973d0e27900dfccf9cede2fef817702df77395555132995892f1979f1f30",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:55:11",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 201,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 100,
+          "Disorder": 100,
+          "OrphaCode": 100,
+          "ExpertLink": 100,
+          "DisorderType": 100,
+          "ClassificationNodeChildList": 100
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare surgical thoracic diseases",
+        "node_occurrences": 100,
+        "distinct_orpha_codes": 98,
+        "distinct_edges": 99
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_187.xml",
+      "bytes": 912262,
+      "sha256": "7c6cd016af9cb9d588064aa19944614b67c2217098c7768e40d3504fcda0e03f",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:55:16",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 2513,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 1256,
+          "Disorder": 1256,
+          "OrphaCode": 1256,
+          "ExpertLink": 1256,
+          "DisorderType": 1256,
+          "ClassificationNodeChildList": 1256
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare skin diseases",
+        "node_occurrences": 1256,
+        "distinct_orpha_codes": 1111,
+        "distinct_edges": 1221
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_188.xml",
+      "bytes": 381029,
+      "sha256": "aa02ca3906a6d77c20f4cba4e9ed669a75b466e9582f8d93fbb046c14272209f",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:55:21",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 1083,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 541,
+          "Disorder": 541,
+          "OrphaCode": 541,
+          "ExpertLink": 541,
+          "DisorderType": 541,
+          "ClassificationNodeChildList": 541
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare renal diseases",
+        "node_occurrences": 541,
+        "distinct_orpha_codes": 515,
+        "distinct_edges": 529
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_189.xml",
+      "bytes": 1392310,
+      "sha256": "af040761b132e3c40fb5e96fba5ec5be843afa4a0897c34acc310b8fa410ddb5",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:55:27",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 3295,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 1647,
+          "Disorder": 1647,
+          "OrphaCode": 1647,
+          "ExpertLink": 1647,
+          "DisorderType": 1647,
+          "ClassificationNodeChildList": 1647
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare ophthalmic disorders",
+        "node_occurrences": 1647,
+        "distinct_orpha_codes": 1340,
+        "distinct_edges": 1552
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_193.xml",
+      "bytes": 752866,
+      "sha256": "982bbdd735bb362bf525ea3251d4838af62cff1364aef4c030367473e0bf1b5d",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:55:32",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 1993,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 996,
+          "Disorder": 996,
+          "OrphaCode": 996,
+          "ExpertLink": 996,
+          "DisorderType": 996,
+          "ClassificationNodeChildList": 996
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare endocrine diseases",
+        "node_occurrences": 996,
+        "distinct_orpha_codes": 721,
+        "distinct_edges": 824
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_194.xml",
+      "bytes": 545599,
+      "sha256": "b43e7ffafa56c678a0408cdff025197d4ee149f4a6d0443d125ead3f53303e4d",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:55:38",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 1349,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 674,
+          "Disorder": 674,
+          "OrphaCode": 674,
+          "ExpertLink": 674,
+          "DisorderType": 674,
+          "ClassificationNodeChildList": 674
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare hematological diseases",
+        "node_occurrences": 674,
+        "distinct_orpha_codes": 630,
+        "distinct_edges": 649
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_195.xml",
+      "bytes": 374312,
+      "sha256": "c3d1a40af2ddd9943f19e7c5dc00389c8f1eb3932805f8729e2f05210ed23c24",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:55:43",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 933,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 466,
+          "Disorder": 466,
+          "OrphaCode": 466,
+          "ExpertLink": 466,
+          "DisorderType": 466,
+          "ClassificationNodeChildList": 466
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare immunological diseases",
+        "node_occurrences": 466,
+        "distinct_orpha_codes": 427,
+        "distinct_edges": 451
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_196.xml",
+      "bytes": 270389,
+      "sha256": "6e4c3a2f97a12cecb9047630606028637d8afc1ef1b9bf7369e5ee1ce17e9f35",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:55:48",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 753,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 376,
+          "Disorder": 376,
+          "OrphaCode": 376,
+          "ExpertLink": 376,
+          "DisorderType": 376,
+          "ClassificationNodeChildList": 376
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare systemic and rheumatological diseases",
+        "node_occurrences": 376,
+        "distinct_orpha_codes": 365,
+        "distinct_edges": 375
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_197.xml",
+      "bytes": 96133,
+      "sha256": "a3ac938bbf8ec6049d9fa85cbab14740a9ad4d47a2d702c5272e7fe57e6e64fd",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:55:54",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 289,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 144,
+          "Disorder": 144,
+          "OrphaCode": 144,
+          "ExpertLink": 144,
+          "DisorderType": 144,
+          "ClassificationNodeChildList": 144
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare odontological diseases",
+        "node_occurrences": 144,
+        "distinct_orpha_codes": 144,
+        "distinct_edges": 143
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_198.xml",
+      "bytes": 316304,
+      "sha256": "379ec48dcb2615096be4a27da61efc02fdba896d77123e9875975685f8114a8c",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:55:59",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 799,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 399,
+          "Disorder": 399,
+          "OrphaCode": 399,
+          "ExpertLink": 399,
+          "DisorderType": 399,
+          "ClassificationNodeChildList": 399
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare circulatory system diseases",
+        "node_occurrences": 399,
+        "distinct_orpha_codes": 375,
+        "distinct_edges": 394
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_199.xml",
+      "bytes": 810622,
+      "sha256": "bb7cccffe48739825c8df5cbfc4120e4aef2a279c73155f2a03bda538f59bc16",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:56:04",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 2219,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 1109,
+          "Disorder": 1109,
+          "OrphaCode": 1109,
+          "ExpertLink": 1109,
+          "DisorderType": 1109,
+          "ClassificationNodeChildList": 1109
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare bone diseases",
+        "node_occurrences": 1109,
+        "distinct_orpha_codes": 1010,
+        "distinct_edges": 1081
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_200.xml",
+      "bytes": 374650,
+      "sha256": "6257547c5240ddd312332583c4b257dbbe4ac9647c31a153117ecab7541624c5",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:56:09",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 1065,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 532,
+          "Disorder": 532,
+          "OrphaCode": 532,
+          "ExpertLink": 532,
+          "DisorderType": 532,
+          "ClassificationNodeChildList": 532
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare otorhinolaryngological diseases",
+        "node_occurrences": 532,
+        "distinct_orpha_codes": 504,
+        "distinct_edges": 528
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_201.xml",
+      "bytes": 161354,
+      "sha256": "82cfb106e1b013f103308bab9c4e4148ab99493f5232e36f8411db4a35758daa",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:56:15",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 419,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 209,
+          "Disorder": 209,
+          "OrphaCode": 209,
+          "ExpertLink": 209,
+          "DisorderType": 209,
+          "ClassificationNodeChildList": 209
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare infertility disorders",
+        "node_occurrences": 209,
+        "distinct_orpha_codes": 170,
+        "distinct_edges": 185
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_202.xml",
+      "bytes": 1099740,
+      "sha256": "d6e47a48ab1261aa3544b76c1c42474053255b3160f29dc37b3e1e3875e11e59",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:56:20",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 2823,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 1411,
+          "Disorder": 1411,
+          "OrphaCode": 1411,
+          "ExpertLink": 1411,
+          "DisorderType": 1411,
+          "ClassificationNodeChildList": 1411
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare neoplastic diseases",
+        "node_occurrences": 1411,
+        "distinct_orpha_codes": 1125,
+        "distinct_edges": 1281
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_203.xml",
+      "bytes": 151094,
+      "sha256": "7707dadee052e6bf66d5eb63d960d04d27ef0ba2400fb448989ecc5eb63d6d7d",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:56:25",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 461,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 230,
+          "Disorder": 230,
+          "OrphaCode": 230,
+          "ExpertLink": 230,
+          "DisorderType": 230,
+          "ClassificationNodeChildList": 230
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare infectious diseases",
+        "node_occurrences": 230,
+        "distinct_orpha_codes": 224,
+        "distinct_edges": 229
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_204.xml",
+      "bytes": 42737,
+      "sha256": "22ed23b50ce42fb6aea2ac2857e0b3afdd3816fcb9cdc5e59ab12a8aa46fa3b8",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:56:31",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 131,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 65,
+          "Disorder": 65,
+          "OrphaCode": 65,
+          "ExpertLink": 65,
+          "DisorderType": 65,
+          "ClassificationNodeChildList": 65
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare disorders due to toxic effects",
+        "node_occurrences": 65,
+        "distinct_orpha_codes": 65,
+        "distinct_edges": 64
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_205.xml",
+      "bytes": 246729,
+      "sha256": "984aa0bc033ceac8ba0d985cdf56cfb27035b5eefd651ca3ec5e5674c017261a",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:56:36",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 681,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 340,
+          "Disorder": 340,
+          "OrphaCode": 340,
+          "ExpertLink": 340,
+          "DisorderType": 340,
+          "ClassificationNodeChildList": 340
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare gynecological and obstetric diseases",
+        "node_occurrences": 340,
+        "distinct_orpha_codes": 318,
+        "distinct_edges": 332
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_209.xml",
+      "bytes": 178660,
+      "sha256": "fdde99945f3394f07767f7a1179ceeb9d5386c6cd4220032cc279c899115a76e",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:56:41",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 515,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 257,
+          "Disorder": 257,
+          "OrphaCode": 257,
+          "ExpertLink": 257,
+          "DisorderType": 257,
+          "ClassificationNodeChildList": 257
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare surgical maxillo-facial diseases",
+        "node_occurrences": 257,
+        "distinct_orpha_codes": 235,
+        "distinct_edges": 240
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_212.xml",
+      "bytes": 9583,
+      "sha256": "061473ebc471e1fab3f026caf3b18ce1e80319df1d1f38b37d52f5d51e6380a7",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:56:46",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 29,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 14,
+          "Disorder": 14,
+          "OrphaCode": 14,
+          "ExpertLink": 14,
+          "DisorderType": 14,
+          "ClassificationNodeChildList": 14
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare allergic disease",
+        "node_occurrences": 14,
+        "distinct_orpha_codes": 14,
+        "distinct_edges": 13
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_216.xml",
+      "bytes": 25855,
+      "sha256": "decf226a07cd43e0bad7640b10def8da1feb45db8dbfc49f3fb3530134ba6947",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:56:51",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 79,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 39,
+          "Disorder": 39,
+          "OrphaCode": 39,
+          "ExpertLink": 39,
+          "DisorderType": 39,
+          "ClassificationNodeChildList": 39
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare teratologic disorders",
+        "node_occurrences": 39,
+        "distinct_orpha_codes": 39,
+        "distinct_edges": 38
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_231.xml",
+      "bytes": 93652,
+      "sha256": "271ef4beaaf00f6b537871b4b723e5c49a4be31ad9811343e155d619d751915b",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:56:56",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 263,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 131,
+          "Disorder": 131,
+          "OrphaCode": 131,
+          "ExpertLink": 131,
+          "DisorderType": 131,
+          "ClassificationNodeChildList": 131
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare systemic or rheumatologic diseases of childhood",
+        "node_occurrences": 131,
+        "distinct_orpha_codes": 128,
+        "distinct_edges": 130
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_233.xml",
+      "bytes": 1576078,
+      "sha256": "59267c92529cc821e8e4f038214e7efe1d43b118d886dbca172ff29c48c393d3",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:57:01",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 3909,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 1954,
+          "Disorder": 1954,
+          "OrphaCode": 1954,
+          "ExpertLink": 1954,
+          "DisorderType": 1954,
+          "ClassificationNodeChildList": 1954
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare transplant-related disorders",
+        "node_occurrences": 1954,
+        "distinct_orpha_codes": 1673,
+        "distinct_edges": 1855
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Classifications/en_product3_235.xml",
+      "bytes": 2063,
+      "sha256": "c7b46ad3775725e993da76727acd44319bab6f030b6c960fa73c92888ed9954e",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:57:12",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "ClassificationList": 1,
+          "Classification": 1,
+          "OrphaNumber": 1,
+          "Name": 5,
+          "ClassificationNodeRootList": 1,
+          "ClassificationNode": 2,
+          "Disorder": 2,
+          "OrphaCode": 2,
+          "ExpertLink": 2,
+          "DisorderType": 2,
+          "ClassificationNodeChildList": 2
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "classification": "Orphanet classification of rare disorder without a determined diagnosis",
+        "node_occurrences": 2,
+        "distinct_orpha_codes": 2,
+        "distinct_edges": 1
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Epidemiology/en_product9_prev.xml",
+      "bytes": 16178169,
+      "sha256": "6b492b3cc61e5a0327de12f59386a07a071760a938d0bbd8f525bc4a5f71b7f0",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:57:58",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "DisorderList": 1,
+          "Disorder": 6728,
+          "OrphaCode": 6728,
+          "ExpertLink": 6728,
+          "Name": 102097,
+          "DisorderType": 6728,
+          "DisorderGroup": 6728,
+          "PrevalenceList": 6728,
+          "Prevalence": 17108,
+          "Source": 17108,
+          "PrevalenceType": 17108,
+          "PrevalenceQualification": 17108,
+          "PrevalenceClass": 17108,
+          "ValMoy": 17108,
+          "PrevalenceGeographic": 17108,
+          "PrevalenceValidationStatus": 17108
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "records": 6728,
+        "distinct_orpha_codes": 6728,
+        "types": {
+          "Disease": 3712,
+          "Malformation syndrome": 1699,
+          "Clinical subtype": 482,
+          "Clinical group": 182,
+          "Category": 131,
+          "Particular clinical situation in a disease or syndrome": 59,
+          "Etiological subtype": 97,
+          "Biological anomaly": 11,
+          "Morphological anomaly": 281,
+          "Clinical syndrome": 45,
+          "Histopathological subtype": 29
+        },
+        "prevalence_types": {
+          "Cases/families": 3619,
+          "Point prevalence": 8304,
+          "Annual incidence": 3068,
+          "Prevalence at birth": 2070,
+          "Lifetime Prevalence": 47
+        }
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Epidemiology/fr_product9_prev.xml",
+      "bytes": 16213577,
+      "sha256": "2658c2fcc43c30c9351475c86053d290a2ab93725b9f1217fb7ae1fc62545c34",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:59:48",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "DisorderList": 1,
+          "Disorder": 6728,
+          "OrphaCode": 6728,
+          "ExpertLink": 6728,
+          "Name": 102097,
+          "DisorderType": 6728,
+          "DisorderGroup": 6728,
+          "PrevalenceList": 6728,
+          "Prevalence": 17108,
+          "Source": 17108,
+          "PrevalenceType": 17108,
+          "PrevalenceQualification": 17108,
+          "PrevalenceClass": 17108,
+          "ValMoy": 17108,
+          "PrevalenceGeographic": 17108,
+          "PrevalenceValidationStatus": 17108
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "records": 6728,
+        "distinct_orpha_codes": 6728,
+        "types": {
+          "Maladie": 3712,
+          "Syndrome  malformatif": 1699,
+          "Sous-type clinique": 482,
+          "Groupe clinique": 182,
+          "Catégorie": 131,
+          "Situation clinique particulière dans une maladie ou un syndrome": 59,
+          "Sous-type étiologique": 97,
+          "Anomalie biologique": 11,
+          "Anomalie morphologique": 281,
+          "Syndrome clinique": 45,
+          "Sous-type histo-pathologique": 29
+        }
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Genes/en_product6.xml",
+      "bytes": 22612034,
+      "sha256": "f1c039f78683beea7ca5b34d1c01c4ec98f80e8ca488eee69770074db1020e39",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:57:31",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "DisorderList": 1,
+          "Disorder": 4245,
+          "OrphaCode": 4245,
+          "ExpertLink": 4245,
+          "Name": 46747,
+          "DisorderType": 4245,
+          "DisorderGroup": 4245,
+          "DisorderGeneAssociationList": 4245,
+          "DisorderGeneAssociation": 8503,
+          "SourceOfValidation": 8503,
+          "Gene": 8503,
+          "Symbol": 8503,
+          "SynonymList": 8503,
+          "Synonym": 27732,
+          "GeneType": 8503,
+          "ExternalReferenceList": 8503,
+          "ExternalReference": 58078,
+          "Source": 58078,
+          "Reference": 58078,
+          "LocusList": 8503,
+          "Locus": 8502,
+          "GeneLocus": 8502,
+          "LocusKey": 8502,
+          "DisorderGeneAssociationType": 8503,
+          "DisorderGeneAssociationStatus": 8503
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "records": 4245,
+        "distinct_orpha_codes": 4245,
+        "types": {
+          "Disease": 2497,
+          "Malformation syndrome": 823,
+          "Clinical subtype": 603,
+          "Etiological subtype": 199,
+          "Biological anomaly": 9,
+          "Morphological anomaly": 84,
+          "Clinical syndrome": 3,
+          "Particular clinical situation in a disease or syndrome": 1,
+          "Histopathological subtype": 23,
+          "Clinical group": 3
+        }
+      }
+    },
+    {
+      "path": "Sources/Orphanet/Linearisation/en_product7.xml",
+      "bytes": 12778388,
+      "sha256": "63d0e31a72141a9efe6746f8fd82c2bae67b4212809a49557a2229fe02cc4a74",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:57:41",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "DisorderList": 1,
+          "Disorder": 10101,
+          "OrphaCode": 30241,
+          "ExpertLink": 10101,
+          "Name": 50381,
+          "DisorderDisorderAssociationList": 10101,
+          "DisorderDisorderAssociation": 20140,
+          "TargetDisorder": 20140,
+          "RootDisorder": 20140,
+          "DisorderDisorderAssociationType": 20140
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "records": 10101,
+        "distinct_orpha_codes": 10101,
+        "types": {
+          "null": 10101
+        },
+        "association_types": {
+          "Preferential parent": 20140
+        }
+      }
+    },
+    {
+      "path": "Sources/Orphanet/NaturalHistory/en_product9_ages.xml",
+      "bytes": 6948952,
+      "sha256": "38fef7e9e398addb147e57df7bb523e5ef072e03c0208ae81b37a2fd200af1ab",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:57:51",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "DisorderList": 1,
+          "Disorder": 7790,
+          "OrphaCode": 7790,
+          "ExpertLink": 7790,
+          "Name": 43631,
+          "DisorderType": 7790,
+          "DisorderGroup": 7790,
+          "AverageAgeOfOnsetList": 7790,
+          "AverageAgeOfOnset": 12312,
+          "TypeOfInheritanceList": 7790,
+          "TypeOfInheritance": 7949
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "records": 7790,
+        "distinct_orpha_codes": 7790,
+        "types": {
+          "Disease": 4119,
+          "Malformation syndrome": 1794,
+          "Clinical subtype": 799,
+          "Clinical group": 194,
+          "Category": 135,
+          "Particular clinical situation in a disease or syndrome": 63,
+          "Etiological subtype": 227,
+          "Biological anomaly": 13,
+          "Morphological anomaly": 352,
+          "Clinical syndrome": 50,
+          "Histopathological subtype": 44
+        }
+      }
+    },
+    {
+      "path": "Sources/Orphanet/NaturalHistory/fr_product9_ages.xml",
+      "bytes": 7056890,
+      "sha256": "a5d3f22223d895483c483ca788380b7868e127c1d7e7cf72df649f46edff2598",
+      "receipt_matches": true,
+      "xml": {
+        "root": "JDBOR",
+        "attributes": {
+          "date": "2026-06-23 07:59:41",
+          "version": "1.3.42 / 4.1.8 [2025-03-03]",
+          "copyright": "Orphanet (c) 2026",
+          "dbserver": "jdbc:sybase:Tds:canard.orpha.net:2020"
+        },
+        "counts": {
+          "Availability": 1,
+          "Licence": 1,
+          "FullName": 1,
+          "ShortIdentifier": 1,
+          "LegalCode": 1,
+          "DisorderList": 1,
+          "Disorder": 7790,
+          "OrphaCode": 7790,
+          "ExpertLink": 7790,
+          "Name": 43631,
+          "DisorderType": 7790,
+          "DisorderGroup": 7790,
+          "AverageAgeOfOnsetList": 7790,
+          "AverageAgeOfOnset": 12312,
+          "TypeOfInheritanceList": 7790,
+          "TypeOfInheritance": 7949
+        },
+        "license": "CC-BY-4.0"
+      },
+      "details": {
+        "records": 7790,
+        "distinct_orpha_codes": 7790,
+        "types": {
+          "Maladie": 4119,
+          "Syndrome  malformatif": 1794,
+          "Sous-type clinique": 799,
+          "Groupe clinique": 194,
+          "Catégorie": 135,
+          "Situation clinique particulière dans une maladie ou un syndrome": 63,
+          "Sous-type étiologique": 227,
+          "Anomalie biologique": 13,
+          "Anomalie morphologique": 352,
+          "Syndrome clinique": 50,
+          "Sous-type histo-pathologique": 44
+        }
+      }
+    },
+    {
+      "path": "Sources/WHO/icdapi-setup-2.6.0.msi",
+      "bytes": 69869568,
+      "sha256": "bc487c9196c3034b8409f027da774b149a5ff710841ad8e6fec3f7d6dcd5b871",
+      "receipt_matches": true
+    }
+  ],
+  "mondo": {
+    "release": "releases/2026-12-01",
+    "graph_nodes_all_namespaces": 64110,
+    "graph_edges_all_predicates": 114124,
+    "logical_definition_axioms": 7793,
+    "mondo_classes_json": 36176,
+    "active_mondo_classes": 31828,
+    "deprecated_mondo_classes_json": 4348,
+    "mondo_classes_obo": 36102,
+    "active_ids_match": true,
+    "json_only_ids": 74,
+    "obo_only_ids": 0,
+    "active_is_a_graph": {
+      "vertices": 31828,
+      "unique_edges": 46458,
+      "roots": 4,
+      "multi_parent": 10795,
+      "topologically_processed": 31828,
+      "unprocessed_due_to_cycles_or_descendants": 0
+    },
+    "declared_license": "CC-BY-4.0"
+  },
+  "orphanet": {
+    "classification_files": 34,
+    "classification_node_occurrences": 48261,
+    "merged_classification_is_a_like_parent_graph": {
+      "vertices": 10102,
+      "unique_edges": 19712,
+      "roots": 31,
+      "multi_parent": 4391,
+      "topologically_processed": 10102,
+      "unprocessed_due_to_cycles_or_descendants": 0
+    },
+    "orpha_codes_missing_from_alignment": [
+      "618137"
+    ],
+    "alignment_ids_bilingual_match": true,
+    "alignment_source_code_tuples_bilingual_match": true,
+    "icd11_mapping_types": {
+      "NTBT": 5163,
+      "E": 1499,
+      "BTNT": 206
+    },
+    "mondo_exact_mapping_target_status_in_release": {
+      "active": 7745,
+      "missing": 2045,
+      "deprecated": 189
+    },
+    "license_declared_in_all_42_files": "CC-BY-4.0"
+  },
+  "limitations": [
+    "Counts are concepts, assertions or records, not a census of diseases.",
+    "No clinical qualification, independent publisher checksum/signature verification, or redistribution review.",
+    "No WHO Foundation data extraction; MSI container signature only.",
+    "Native public collection format not verified without kristal-public snapshot.",
+    "Cross-release mappings are not resolved, replaced or automatically merged."
+  ]
+}

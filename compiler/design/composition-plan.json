@@ -1,0 +1,21 @@
+{
+  "format": "arketype.composition-plan/1.0-non-normatif",
+  "primary_archetype": "referentiel-semantique",
+  "recipe": null,
+  "components": [
+    {
+      "archetype": "taxonomie-classification",
+      "relation": "a_decider",
+      "design_note": "Determine semantic ownership boundaries before admitting any canonical content.",
+      "status": "unresolved"
+    }
+  ],
+  "guidance": "Define boundaries, contracts, references and potential information loss before integration.",
+  "status": "unresolved_design_not_canonical",
+  "ownership": "to_define",
+  "references_pinned": [],
+  "logical_contracts": "to_define",
+  "publication_authorized": false,
+  "activation_authorized": false,
+  "not_registered_as_logical_artifact": true
+}

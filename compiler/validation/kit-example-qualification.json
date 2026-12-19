@@ -1,0 +1,16 @@
+{
+  "catalog_sha256": "873bb7952807871e647e45c8e8a039e70a2b547e600b2e419f62b9a404b8d47e",
+  "framework_version": "11.0.0-draft.4",
+  "graph_id": "example-graph",
+  "graph_sha256": "ad463ff8e4741c69beecad1423a67563c5a1b1b391e507bcdbb0a729bb23d74c",
+  "integration_pack": "coverage-and-check-matched",
+  "languages_tested": [
+    "fr",
+    "fr-CA"
+  ],
+  "namespace_id": "test:project",
+  "profile": "kristal.authoring-framework-qualification/11.0-draft.4",
+  "read_only": true,
+  "reference_coverage_match": true,
+  "valid": true
+}

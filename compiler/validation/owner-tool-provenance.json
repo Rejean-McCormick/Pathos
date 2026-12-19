@@ -1,0 +1,11 @@
+{
+  "kit_version": "4.0.0-draft.4",
+  "framework_version": "11.0.0-draft.4",
+  "framework_files_verified": 13,
+  "copied_unmodified": {
+    "tools/kristal.py": "e4ad7505cda3461711e2a9c933b367cd0814941ee99d9bbeb69b25404ca4b605",
+    "tools/kristal_v11_core.py": "3aa9b2627c63fab2e10bd4385ce790d9330072255558d295c1bf6bab5444dc6d",
+    "scripts/qualify_framework_v11.py": "5b7e3794697242639a270bb3a8dbb21bacfe14c3d617529441939a8ac213861e",
+    "contracts/v11-framework-pin.json": "cdb7df8e63ea609c3cda368de012e210f7a07e0d4d86c315ac0059ae996a030e"
+  }
+}

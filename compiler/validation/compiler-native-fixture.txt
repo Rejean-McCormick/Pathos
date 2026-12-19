@@ -1,0 +1,1 @@
+PASS: synthetic reviewed hierarchy export validated against exact pinned Framework schemas and semantic reference validator; no medical identity admission.

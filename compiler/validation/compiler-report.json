@@ -1,0 +1,68 @@
+{
+  "status": "private_alignment_candidates_not_canon",
+  "wikidata_scan": {
+    "status": "not_run_missing_local_dump"
+  },
+  "canonical_identities_allocated": 0,
+  "clinical_use": false,
+  "elapsed_seconds": 30.17,
+  "keys_by_system": {
+    "DOID": 11940,
+    "HP": 20484,
+    "ICD11F": 34072,
+    "ICD11MMS": 35664,
+    "MONDO": 32019,
+    "OMIM": 10019,
+    "ORPHA": 11666
+  },
+  "key_evidence": 1488428,
+  "english_labeled_keys": 63956,
+  "mapping_candidates": 85699,
+  "edge_candidates": 735443,
+  "edge_status": {
+    "identity_pending": 77803,
+    "negative_annotation_not_exclusion": 733,
+    "semantic_review_required": 656907
+  },
+  "mapped_keys_non_deprecated_claims": 0,
+  "ambiguous_keys": 0,
+  "wikidata_claims": 0,
+  "skipped": {
+    "mondo_nonactive_or_nonclass": 5572
+  },
+  "integrity_check": "ok",
+  "foreign_key_violations": 0,
+  "total_lookup_keys": 155864,
+  "source_concept_keys_by_system": {
+    "HP": 20482,
+    "MONDO": 31828,
+    "ORPHA": 11646
+  },
+  "source_relation_occurrences": 840355,
+  "source_record_occurrences": 577175,
+  "mapping_occurrences_in_intake": 104912,
+  "icd_parent_resolution": {
+    "ambiguous": 332,
+    "no_parent_reference": 313,
+    "unique_candidate": 73603
+  },
+  "mapping_relation_counts": {
+    "BTNT (Le code ORPHA est plus large que le code cible utilisé pour le représenter)": 4138,
+    "BTNT (ORPHAcode is broader than the targeted code used to represent it)": 4138,
+    "E (Alignement exact: les deux concepts sont équivalents)": 11715,
+    "E (Exact mapping: the two concepts are equivalent)": 11715,
+    "ND (Non décidé/impossible de décider: l'alignement ne peut être qualifié avec les mentions existantes)": 29,
+    "ND (not yet decided/unable to decide: the alignment cannot be qualified by any of the existing labels)": 29,
+    "NTBT (Le code ORPHA est plus restreint que le code cible utilisé pour le représenter)": 797,
+    "NTBT (ORPHAcode is narrower than the targeted code used to represent it)": 797,
+    "http://www.w3.org/2004/02/skos/core#broadMatch": 2,
+    "http://www.w3.org/2004/02/skos/core#exactMatch": 16334,
+    "http://www.w3.org/2004/02/skos/core#narrowMatch": 2,
+    "source_xref_unspecified": 36003
+  },
+  "distinct_hierarchy_triples": 77803,
+  "input_source_count": 51,
+  "coverage_note": "No Wikidata dump or claim extract supplied; zero matched keys means not measured, not absent from Wikidata. No canonical identity admitted.",
+  "timing_note": "Compile elapsed excludes source intake, TSV export and any Wikidata scan; not a clinical-runtime benchmark.",
+  "source_scope": "Disease-focused intake; medication data, WHO Foundation full export and MONDO OBO duplicate serialization not processed as independent facts."
+}
